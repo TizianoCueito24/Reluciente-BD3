@@ -135,8 +135,8 @@ Requisitos: MongoDB Server 8.x (o 7.x), `mongosh` y las MongoDB Database Tools (
 Todo se ejecuta desde la **raíz del repositorio**.
 
 ```powershell
-git clone https://github.com/TizianoCueito24/Reluciente.git
-cd Reluciente
+git clone https://github.com/TizianoCueito24/Reluciente-BD3.git
+cd Reluciente-BD3
 ```
 
 ### 5.1 Carpetas y keyFile
