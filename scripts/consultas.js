@@ -1,8 +1,4 @@
-// =====================================================================
-// Reluciente - Consultas MQL (Sección 6 del README)
-// Se ejecuta contra el replica set con el USUARIO DE APLICACIÓN:
-//   mongosh "mongodb://localhost:27017,localhost:27018,localhost:27019/reluciente_db?replicaSet=relucienteRS&authSource=reluciente_db" -u reluciente_app -p TU_CLAVE_APP --file scripts/consultas.js
-// =====================================================================
+
 const rdb = db.getSiblingDB("reluciente_db");
 
 // ---------------------------------------------------------------------
